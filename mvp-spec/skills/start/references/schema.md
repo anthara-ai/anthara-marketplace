@@ -62,7 +62,7 @@ Documents are written in interview order, one at a time, and the founder reviews
 - Complete, then as short as completeness allows: nothing missing that an engineer would need, nothing present that they would skip.
 - Nothing invented: every statement traces to the founder; every unknown is a 13 row. "I don't know" is a valid answer.
 - 15 is the only document that may carry research, and says so in its first line; everything in 01–14 traces to the founder.
-- Diagrams are Mermaid. Wireframes are self-contained grayscale HTML with inline styles and script only, clickable screen to screen, mid-fidelity — layout, hierarchy, controls, flow and states; never colour, typeface or imagery.
+- Diagrams are Mermaid. Wireframes are self-contained grayscale HTML with inline styles and script only, clickable screen to screen, mid-fidelity — layout, hierarchy, controls, flow and states; never colour, typeface or imagery. Every wireframe file ends, outside the device frame, with the line "These are indicative wireframes. Organizational theme or brand guidelines must be applied at the time of development."
 
 ## Packaging
 
